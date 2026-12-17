@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/OM2356/OMs/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/OM2356/OMs/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/OM2356/OMs/tree/master/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/OM2356/OMs/tree/master/0051-n-queens) |
 | [0486-predict-the-winner](https://github.com/OM2356/OMs/tree/master/0486-predict-the-winner) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/OM2356/OMs/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/OM2356/OMs/tree/master/3514-number-of-unique-xor-triplets-ii) |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/OM2356/OMs/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/OM2356/OMs/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/OM2356/OMs/tree/master/0047-permutations-ii) |
+| [0051-n-queens](https://github.com/OM2356/OMs/tree/master/0051-n-queens) |
 ## Stack
 |  |
 | ------- |
@@ -244,4 +246,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/OM2356/OMs/tree/master/0486-predict-the-winner) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/OM2356/OMs/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
