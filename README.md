@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/OM2356/OMs/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/OM2356/OMs/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/OM2356/OMs/tree/master/0055-jump-game) |
+| [0056-merge-intervals](https://github.com/OM2356/OMs/tree/master/0056-merge-intervals) |
 | [0486-predict-the-winner](https://github.com/OM2356/OMs/tree/master/0486-predict-the-winner) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/OM2356/OMs/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/OM2356/OMs/tree/master/3514-number-of-unique-xor-triplets-ii) |
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/OM2356/OMs/tree/master/0018-4sum) |
 | [0047-permutations-ii](https://github.com/OM2356/OMs/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/OM2356/OMs/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/OM2356/OMs/tree/master/0056-merge-intervals) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/OM2356/OMs/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/OM2356/OMs/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/OM2356/OMs/tree/master/3517-smallest-palindromic-rearrangement-i) |
@@ -261,4 +263,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0051-n-queens](https://github.com/OM2356/OMs/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/OM2356/OMs/tree/master/0052-n-queens-ii) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/OM2356/OMs/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
